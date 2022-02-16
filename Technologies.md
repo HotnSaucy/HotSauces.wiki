@@ -1,0 +1,1 @@
+<!-- let's keep some basic notes about what we used in our tech stack, the versions we installed, libraries, frameworks -->
