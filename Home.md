@@ -1,2 +1,6 @@
-# Welcome to the Hot 'N' Saucy wiki!
-![Hot 'N' Saucy chili pepper and flame logo](https://github.com/HotnSaucy/HotSauces/blob/main/public/hotnsaucylogo.png)
+<h3 align="center">
+Welcome to the Hot 'N' Saucy wiki!
+</h3>
+<p align="center">
+<img width="500px" src="public/hotnsaucylogo.png" alt="Hot 'N' Saucy chili pepper and flame logo">
+</p>
